@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloqa — CineHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">🎬 Cine<span>Hub</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Asosiy</a>
+      <a href="bizhaqimizda.html">Biz haqimizda</a>
+      <a href="batavsil.html">Batafsil</a>
+      <a href="aloqa.html" class="active">Aloqa</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" title="Rejimni o'zgartirish">☀️</button>
+      <button id="menuToggle" class="menu-toggle">Menu</button>
+    </div>
+  </header>
+
+  <main class="container center-box">
+    <div class="form-card">
+      <h1>Xabar yuborish</h1>
+      <p class="subtitle">Ism, familiya va pochta manzilini kiriting — xabar o'sha pochtaga yuboriladi</p>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="firstName">Ism</label>
+          <input type="text" id="firstName" placeholder="Masalan: Sardor" required>
+        </div>
+
+        <div class="form-group">
+          <label for="lastName">Familiya</label>
+          <input type="text" id="lastName" placeholder="Masalan: Alimov" required>
+        </div>
+
+        <div class="form-group">
+          <label for="userEmail">Pochta (Email)</label>
+          <input type="email" id="userEmail" placeholder="qabulqiluvchi@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="userMessage">Xabar matni</label>
+          <textarea id="userMessage" rows="4" placeholder="Yuboriladigan xabarni yozing..." required></textarea>
+        </div>
+
+        <button type="submit" id="sendBtn" class="primary-btn">📩 Pochtaga xabar yuborish</button>
+      </form>
+
+      <div id="formStatus" class="form-status"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 CineHub. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

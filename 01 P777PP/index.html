@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineHub — Eng Sara Filmlar va Seriallar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">🎬 Cine<span>Hub</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Asosiy</a>
+      <a href="bizhaqimizda.html">Biz haqimizda</a>
+      <a href="batavsil.html">Batafsil</a>
+      <a href="aloqa.html">Aloqa</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" title="Rejimni o'zgartirish">☀️</button>
+      <button id="favBadge" class="fav-badge">❤️ <span id="favCount">0</span></button>
+      <button id="menuToggle" class="menu-toggle">Menu</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Cheksiz kino olamiga xush kelibsiz</h1>
+    <p>Eng mashhur filmlar, reytinglar va tavsiyalar bitta joyda.</p>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Film nomini qidiring...">
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-genre="all">Barchasi</button>
+      <button class="filter-btn" data-genre="fantastika">Fantastika</button>
+      <button class="filter-btn" data-genre="jangari">Jangari</button>
+      <button class="filter-btn" data-genre="drama">Drama</button>
+      <button class="filter-btn" data-genre="sarguzasht">Sarguzasht</button>
+      <button class="filter-btn" data-genre="komediya">Komediya</button>
+      <button id="sortRatingBtn" class="sort-btn">⭐ Top reyting</button>
+    </div>
+
+    <div id="moviesGrid" class="movies-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 CineHub. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
